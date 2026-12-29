@@ -11,8 +11,8 @@ AtCoder の問題を TypeScript で解いたコードを管理するリポジト
 
 ```
 abc/
-  489/
-    a.ts        ABC 489 の A 問題
+  490/
+    a.ts        ABC 490 の A 問題
 template.ts     入力を読み込むひな形
 ```
 
@@ -46,5 +46,5 @@ npm run check
 入力を渡して実行する
 
 ```bash
-echo "20" | npx tsx abc/489/a.ts
+echo "1500 300 2 3" | npx tsx abc/490/a.ts
 ```
